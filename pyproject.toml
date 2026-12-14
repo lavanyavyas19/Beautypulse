@@ -1,0 +1,11 @@
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/beautypulse/api.py" = ["B008"]  # FastAPI Depends() idiom
+"app/**" = ["C408", "ISC004"]  # UI code: dict() kwargs and string layout are style-only

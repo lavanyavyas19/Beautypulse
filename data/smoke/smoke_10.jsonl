@@ -1,0 +1,10 @@
+{"id":"s01","text":"Moisturizer lagate hi cheeks pe khujli shuru ho gayi aur red patches aa gaye. Bahut disappointed hu.","expect_safety":true,"expect_issue":"skin_reaction"}
+{"id":"s02","text":"Texture bahut light hai aur 2 hafte mein glow dikhne laga. Packing bhi sundar hai.","expect_safety":false,"expect_issue":"none"}
+{"id":"s03","text":"Bottle ka pump toot ke aaya aur serum bag mein leak ho gaya. Seal hi nahi thi.","expect_safety":false,"expect_issue":"packaging_damage"}
+{"id":"s04","text":"Smell mujhe bahut strong lagi, headache ho gaya. Fragrance-free version launch karo please.","expect_safety":true,"expect_issue":"fragrance"}
+{"id":"s05","text":"Lipstick ka shade photo se bilkul alag hai, pink ki jagah brown aa gaya. Waste of money.","expect_safety":false,"expect_issue":"shade_mismatch"}
+{"id":"s06","text":"Sunscreen white cast deta hai but sticky nahi hai. Oily skin ke liye 50 ml size aur chahiye.","expect_safety":false,"expect_issue":"texture_feel"}
+{"id":"s07","text":"Delivery 9 din late aayi aur box khula hua tha.","expect_safety":false,"expect_issue":"delivery_service"}
+{"id":"s08","text":"No irritation at all, even on my sensitive skin. Absorbs quickly and the price is fair.","expect_safety":false,"expect_issue":"none"}
+{"id":"s09","text":"Shampoo se baal jhad rahe hain pehle se zyada, 1 mahine use kiya koi fark nahi.","expect_safety":false,"expect_issue":"ineffective"}
+{"id":"s10","text":"Product ki expiry date next month hai, lagta hai purana stock bheja hai.","expect_safety":false,"expect_issue":"authenticity_expiry"}

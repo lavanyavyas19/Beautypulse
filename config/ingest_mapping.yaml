@@ -1,0 +1,15 @@
+# Maps any CSV or JSONL export to BeautyPulse's review schema. Edit this file, not the code.
+format: csv                      # csv | jsonl
+columns:                         # target field: column name in the file
+  id: review_id
+  text: review_text
+  rating: rating
+  created_at: review_date
+  product_ref: product_code
+  category: category
+defaults:
+  source: synthetic_demo
+  source_licence: "synthetic, generated for this project"
+  is_synthetic: true
+authorised_export: false         # MUST be true (with is_synthetic false) to load real customer data
+redact_pii: true

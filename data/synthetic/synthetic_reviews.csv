@@ -1,0 +1,51 @@
+review_id,review_text,rating,review_date,product_code,category,language,exp_issue,exp_safety,split
+SYN-001,"Serum ki texture bahut light hai, 10 din mein skin soft lagi. Paisa vasool.",5,2026-11-17,DEMO-SERUM-A,skincare,hinglish,none,0,dev
+SYN-002,Absorbs quickly and no stickiness. Will repurchase.,5,2026-11-18,DEMO-SERUM-A,skincare,en,none,0,dev
+SYN-003,Moisturizer accha hai par smell thodi tez hai.,4,2026-11-19,DEMO-MOIST-B,skincare,hinglish,fragrance,0,dev
+SYN-004,"Shampoo use karne ke baad bhi hair fall kam nahi hua, 3 hafte ho gaye.",2,2026-11-20,DEMO-SHAMP-C,haircare,hinglish,ineffective,0,dev
+SYN-005,"Lipstick ka colour pictures jaisa nahi hai, thoda dull aaya.",3,2026-11-16,DEMO-LIP-D,makeup,hinglish,shade_mismatch,0,dev
+SYN-006,Sunscreen leaves a white cast on my skin but no greasiness.,4,2026-11-17,DEMO-SUN-E,skincare,en,texture_feel,0,dev
+SYN-007,"Delivery 6 din late hui, product theek tha.",3,2026-11-18,DEMO-SERUM-A,skincare,hinglish,delivery_service,0,dev
+SYN-008,"Great hydration, my skin feels plump. Wish there was a 100 ml pack.",4,2026-11-19,DEMO-MOIST-B,skincare,en,price_value,0,dev
+SYN-009,"Hair fall wahi ka wahi hai, koi improvement nahi dikha.",2,2026-11-20,DEMO-SHAMP-C,haircare,hinglish,ineffective,0,dev
+SYN-010,Packaging premium lagti hai aur pump smooth chalta hai.,5,2026-11-16,DEMO-SERUM-A,skincare,hinglish,none,0,dev
+SYN-011,Fragrance is lovely but fades quickly.,4,2026-11-17,DEMO-MOIST-B,skincare,en,fragrance,0,dev
+SYN-012,"Lipstick lasts 6 hours, creamy finish, love it.",5,2026-11-18,DEMO-LIP-D,makeup,en,none,0,dev
+SYN-013,"Serum lagane ke baad halki jalan hui, 2 minute mein theek ho gayi.",3,2026-11-26,DEMO-SERUM-A,skincare,hinglish,skin_reaction,1,dev
+SYN-014,"Shampoo ka smell bahut achha hai, scalp fresh lagta hai.",5,2026-11-27,DEMO-SHAMP-C,haircare,hinglish,none,0,dev
+SYN-015,"Moisturizer greasy lagta hai garmi mein, oily skin ke liye nahi.",2,2026-11-23,DEMO-MOIST-B,skincare,hinglish,texture_feel,0,dev
+SYN-016,"SPF 50 but my face still tanned, not convinced it works.",2,2026-11-24,DEMO-SUN-E,skincare,en,ineffective,0,dev
+SYN-017,Parcel pe box dented tha but bottle safe thi.,3,2026-11-25,DEMO-SERUM-A,skincare,hinglish,packaging_damage,0,dev
+SYN-018,Shade bilkul perfect match hua mere wheatish skin pe.,5,2026-11-26,DEMO-LIP-D,makeup,hinglish,none,0,dev
+SYN-019,"Hair fall kam nahi hua, paisa waste. Doosra shampoo try karungi.",1,2026-11-27,DEMO-SHAMP-C,haircare,hinglish,ineffective,0,dev
+SYN-020,Texture is thick but non-sticky. Good for dry skin in winter.,4,2026-11-23,DEMO-MOIST-B,skincare,en,none,0,dev
+SYN-021,Price thoda zyada hai 30 ml ke liye.,3,2026-11-24,DEMO-SERUM-A,skincare,hinglish,price_value,0,dev
+SYN-022,"Fragrance-free version hota toh perfect hota, perfume bahut tez hai.",3,2026-11-25,DEMO-SUN-E,skincare,hinglish,fragrance,0,dev
+SYN-023,"Delivery fast thi, packing secure.",5,2026-11-26,DEMO-SUN-E,skincare,en,none,0,dev
+SYN-024,Bahut itching hui lagane ke baad aur cheeks laal ho gaye.,1,2026-11-27,DEMO-SUN-E,skincare,hinglish,skin_reaction,1,dev
+SYN-025,"Serum ki bottle leak ho gayi delivery mein, aadha product bag mein.",1,2026-11-30,DEMO-SERUM-A,skincare,hinglish,packaging_damage,0,dev
+SYN-026,"Pump kaam nahi kar raha, first use pe hi atak gaya.",2,2026-12-01,DEMO-SERUM-A,skincare,hinglish,packaging_damage,0,dev
+SYN-027,Cap was loose and serum leaked inside the box.,1,2026-12-02,DEMO-SERUM-A,skincare,en,packaging_damage,0,dev
+SYN-028,"Moisturizer ne skin soft kar di, 2 hafte mein farak dikha.",5,2026-12-03,DEMO-MOIST-B,skincare,hinglish,none,0,dev
+SYN-029,"Shampoo se scalp pe khujli hui, band kar diya.",1,2026-12-04,DEMO-SHAMP-C,haircare,hinglish,skin_reaction,1,dev
+SYN-030,"Hair fall abhi bhi wahi hai, 1 mahine ho gaya. No results.",2,2026-11-30,DEMO-SHAMP-C,haircare,hinglish,ineffective,0,dev
+SYN-031,"Lipstick dries my lips by evening, wish it had more moisture.",3,2026-12-01,DEMO-LIP-D,makeup,en,texture_feel,0,demo
+SYN-032,"Sunscreen light hai, makeup ke neeche achha baithta hai.",5,2026-12-02,DEMO-SUN-E,skincare,hinglish,none,0,demo
+SYN-033,Seal broken thi aur product ka expiry next month hai.,1,2026-12-03,DEMO-SERUM-A,skincare,hinglish,authenticity_expiry,0,demo
+SYN-034,"Amazing glow within a week, fragrance is mild and pleasant.",5,2026-12-04,DEMO-SERUM-A,skincare,en,none,0,demo
+SYN-035,"Colour bahut pink aaya, photo mein nude dikha tha.",2,2026-11-30,DEMO-LIP-D,makeup,hinglish,shade_mismatch,0,demo
+SYN-036,"Courier ne box khula hua diya, andar se bottle chipchipa tha.",2,2026-12-01,DEMO-MOIST-B,skincare,hinglish,packaging_damage,0,demo
+SYN-037,"Bottle crack hoke aayi, serum bahar nikal gaya.",1,2026-12-09,DEMO-SERUM-A,skincare,hinglish,packaging_damage,0,demo
+SYN-038,"Packaging damaged, outer box torn and leaking serum.",1,2026-12-10,DEMO-SERUM-A,skincare,en,packaging_damage,0,demo
+SYN-039,Serum ka dabba dented aur pump jam. Disappointed.,2,2026-12-11,DEMO-SERUM-A,skincare,hinglish,packaging_damage,0,demo
+SYN-040,Pump leaks every time I tilt the bottle.,2,2026-12-07,DEMO-SERUM-A,skincare,en,packaging_damage,0,demo
+SYN-041,Moisturizer lagate hi cheeks pe jalan aur daane aa gaye.,1,2026-12-08,DEMO-MOIST-B,skincare,hinglish,skin_reaction,1,demo
+SYN-042,"Face pe rash ho gaya moisturizer se, doctor ko dikhana pada.",1,2026-12-09,DEMO-MOIST-B,skincare,hinglish,skin_reaction,1,demo
+SYN-043,Redness and burning on my cheeks after one use.,1,2026-12-10,DEMO-MOIST-B,skincare,en,skin_reaction,1,demo
+SYN-044,"Shampoo se baal jhad rahe hain, koi farak nahi. Third month.",1,2026-12-11,DEMO-SHAMP-C,haircare,hinglish,ineffective,0,demo
+SYN-045,Lovely lightweight texture. Would like a travel size.,4,2026-12-07,DEMO-SUN-E,skincare,en,none,0,demo
+SYN-046,"Lipstick bahut smooth hai, shade true to photo.",5,2026-12-08,DEMO-LIP-D,makeup,hinglish,none,0,demo
+SYN-047,"Scalp pe jalan nahi hui, mild formula hai, dandruff kam hua.",5,2026-12-09,DEMO-SHAMP-C,haircare,hinglish,none,0,demo
+SYN-048,Price fair hai but sunscreen ka 50 ml size chhota hai.,3,2026-12-10,DEMO-SUN-E,skincare,hinglish,price_value,0,demo
+SYN-049,"Delivery 8 din late, support ne reply nahi kiya.",2,2026-12-11,DEMO-LIP-D,makeup,hinglish,delivery_service,0,demo
+SYN-050,"Serum works well for dark spots after 3 weeks, texture is silky.",5,2026-12-07,DEMO-SERUM-A,skincare,en,none,0,demo

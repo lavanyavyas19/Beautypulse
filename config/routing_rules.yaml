@@ -1,0 +1,13 @@
+# First matching rule wins. Output is a RECOMMENDATION record, never a ticket.
+# when: safety_flag (bool), issue_type (list), severity_min (int)
+rules:
+  - {id: R1_safety, when: {safety_flag: true}, team: quality_safety, priority: urgent, cc: []}
+  - {id: R2_authenticity, when: {issue_type: [authenticity_expiry]}, team: quality_safety, priority: high, cc: [customer_experience]}
+  - {id: R3_packaging, when: {issue_type: [packaging_damage]}, team: packaging_supply, priority: normal, cc: []}
+  - {id: R4_delivery, when: {issue_type: [delivery_service]}, team: customer_experience, priority: normal, cc: []}
+  - {id: R5_ineffective_severe, when: {issue_type: [ineffective], severity_min: 2}, team: marketing_claims, priority: high, cc: [product_development]}
+  - {id: R6_ineffective, when: {issue_type: [ineffective]}, team: product_development, priority: normal, cc: []}
+  - {id: R7_formulation, when: {issue_type: [texture_feel, fragrance, shade_mismatch]}, team: product_development, priority: normal, cc: []}
+  - {id: R8_price, when: {issue_type: [price_value]}, team: marketing_claims, priority: low, cc: []}
+  - {id: R9_none, when: {issue_type: [none]}, team: no_action, priority: low, cc: []}
+default: {id: R0_default, team: customer_experience, priority: low, cc: []}

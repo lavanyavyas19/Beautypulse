@@ -1,0 +1,5 @@
+review_id,review_text,rating,review_date,product_code,category
+N8N-S01,"Serum lagate hi chehre pe bahut jalan hui aur laal ho gaya, turant dhoya.",1,2026-12-12,DEMO-SERUM-A,skincare
+N8N-S02,Developed a rash and itching on my cheeks the next morning after using this moisturizer.,1,2026-12-12,DEMO-MOIST-B,skincare
+N8N-S03,"Mild swelling around my eyes after two uses, stopped using it immediately.",2,2026-12-12,DEMO-MOIST-B,skincare
+N8N-S04,Lip balm ka flavour mast hai aur hydration poore din rehta hai.,5,2026-12-12,DEMO-LIP-D,makeup

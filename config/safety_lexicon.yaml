@@ -1,0 +1,46 @@
+# Recall-first safety backstop. Hinglish terms are drafted by Claude and MUST be reviewed by the project owner.
+# strong -> raises a safety alert; weak -> sends the review to the human queue only.
+negators: ["no", "not", "never", "without", "nahi", "nhi", "nahin", "bina", "koi", "na", "ni", "zero"]  # quoted: bare no parses as boolean in YAML
+terms:
+  - {term: rash, lang: en, strength: strong}
+  - {term: rashes, lang: en, strength: strong}
+  - {term: burning, lang: en, strength: strong}
+  - {term: burnt, lang: en, strength: strong}
+  - {term: burn, lang: en, strength: strong}
+  - {term: itching, lang: en, strength: strong}
+  - {term: itchy, lang: en, strength: strong}
+  - {term: itch, lang: en, strength: strong}
+  - {term: allergy, lang: en, strength: strong}
+  - {term: allergic, lang: en, strength: strong}
+  - {term: swelling, lang: en, strength: strong}
+  - {term: swollen, lang: en, strength: strong}
+  - {term: hives, lang: en, strength: strong}
+  - {term: blisters, lang: en, strength: strong}
+  - {term: blister, lang: en, strength: strong}
+  - {term: stinging, lang: en, strength: strong}
+  - {term: irritation, lang: en, strength: strong}
+  - {term: irritated, lang: en, strength: strong}
+  - {term: red patches, lang: en, strength: strong}
+  - {term: infection, lang: en, strength: strong}
+  - {term: redness, lang: en, strength: weak}
+  - {term: breakout, lang: en, strength: weak}
+  - {term: breakouts, lang: en, strength: weak}
+  - {term: jalan, lang: hinglish, strength: strong}
+  - {term: jalne, lang: hinglish, strength: strong}
+  - {term: jalna, lang: hinglish, strength: strong}
+  - {term: khujli, lang: hinglish, strength: strong}
+  - {term: khujlee, lang: hinglish, strength: strong}
+  - {term: sujan, lang: hinglish, strength: strong}
+  - {term: soojan, lang: hinglish, strength: strong}
+  - {term: chhale, lang: hinglish, strength: strong}
+  - {term: laal ho, lang: hinglish, strength: strong}
+  - {term: daane, lang: hinglish, strength: weak}
+  - {term: dane, lang: hinglish, strength: weak}
+  - {term: pimples, lang: en, strength: weak}
+  - {term: pimple, lang: en, strength: weak}
+  - {term: phunsi, lang: hinglish, strength: weak}
+  - {term: phunsiyan, lang: hinglish, strength: weak}
+# A WEAK term in the same sentence as one of these use/time cues is escalated to an alert (recall-first).
+# Uncertain causation ("pata nahi isse hua ya nahi", "maybe") does NOT suppress a hit: a human decides cause.
+temporal_cues: ["ke baad", "baad mein", "after", "lagate hi", "lagane se", "use karne se", "next day",
+                "next morning", "agle din", "turant", "immediately"]

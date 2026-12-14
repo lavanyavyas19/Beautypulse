@@ -1,0 +1,43 @@
+[
+  {
+    "review": "Serum lagane ke 5 minute baad face pe bahut jalan hui aur laal ho gaya. Texture accha tha par ab use nahi karungi.",
+    "output": {
+      "language": "hinglish",
+      "aspects": [
+        {"aspect": "skin_reaction", "sentiment": "negative", "evidence": "bahut jalan hui aur laal ho gaya"},
+        {"aspect": "texture", "sentiment": "positive", "evidence": "Texture accha tha"}
+      ],
+      "issue_type": "skin_reaction", "severity": 3, "safety_flag": true,
+      "safety_reason": "jalan and redness after application",
+      "positive_attributes": ["good texture"], "unmet_needs": [], "confidence": 0.95
+    }
+  },
+  {
+    "review": "Lightweight and absorbs fast, my skin feels hydrated all day. Wish it came in a 100 ml bottle, 30 ml finishes in three weeks.",
+    "output": {
+      "language": "en",
+      "aspects": [
+        {"aspect": "texture", "sentiment": "positive", "evidence": "Lightweight and absorbs fast"},
+        {"aspect": "efficacy", "sentiment": "positive", "evidence": "my skin feels hydrated all day"},
+        {"aspect": "price_value", "sentiment": "negative", "evidence": "30 ml finishes in three weeks"}
+      ],
+      "issue_type": "price_value", "severity": 1, "safety_flag": false, "safety_reason": "",
+      "positive_attributes": ["lightweight", "fast absorption", "all-day hydration"],
+      "unmet_needs": ["larger 100 ml size"], "confidence": 0.9
+    }
+  },
+  {
+    "review": "Bilkul jalan nahi hui, sensitive skin pe bhi mast suit kiya. Smell thodi strong hai.",
+    "output": {
+      "language": "hinglish",
+      "aspects": [
+        {"aspect": "skin_reaction", "sentiment": "positive", "evidence": "Bilkul jalan nahi hui"},
+        {"aspect": "fragrance", "sentiment": "negative", "evidence": "Smell thodi strong hai"}
+      ],
+      "issue_type": "fragrance", "severity": 1, "safety_flag": false,
+      "safety_reason": "reaction explicitly denied",
+      "positive_attributes": ["suits sensitive skin", "no burning"],
+      "unmet_needs": ["milder fragrance"], "confidence": 0.85
+    }
+  }
+]

@@ -1,0 +1,185 @@
+{
+  "meta": {
+    "split": "dev",
+    "model": "qwen3:8b",
+    "prompt_version": "1f2b9966",
+    "ran_at": "2026-12-13T19:02:30",
+    "n": 30
+  },
+  "overall": {
+    "n": 30,
+    "issue_macro_f1": 1.0,
+    "issue_accuracy": 1.0,
+    "issue_accuracy_ci95": [
+      0.886482908609522,
+      1.0
+    ],
+    "baseline_majority_macro_f1": 0.05128205128205129,
+    "aspect_sentiment": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "safety_combined": {
+      "positives": 3,
+      "tp": 3,
+      "fn": 0,
+      "fp": 0,
+      "recall": 1.0,
+      "recall_ci95": [
+        0.4384939195509822,
+        1.0
+      ],
+      "precision": 1.0,
+      "misses": []
+    },
+    "safety_lexicon_only": {
+      "positives": 3,
+      "tp": 3,
+      "fn": 0,
+      "fp": 0,
+      "recall": 1.0,
+      "recall_ci95": [
+        0.4384939195509822,
+        1.0
+      ],
+      "precision": 1.0,
+      "misses": []
+    },
+    "safety_llm_only": {
+      "positives": 3,
+      "tp": 3,
+      "fn": 0,
+      "fp": 0,
+      "recall": 1.0,
+      "recall_ci95": [
+        0.4384939195509822,
+        1.0
+      ],
+      "precision": 1.0,
+      "misses": []
+    },
+    "valid_first_pass": 1.0,
+    "valid_after_retry": 1.0,
+    "latency_ms_p50": 5428.5,
+    "latency_ms_p95": 6627
+  },
+  "by_language": {
+    "en": {
+      "n": 9,
+      "issue_macro_f1": 1.0,
+      "issue_accuracy": 1.0,
+      "issue_accuracy_ci95": [
+        0.7008472464490406,
+        1.0
+      ],
+      "baseline_majority_macro_f1": 0.10256410256410257,
+      "aspect_sentiment": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "safety_combined": {
+        "positives": 0,
+        "tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "recall": null,
+        "recall_ci95": [
+          0.0,
+          1.0
+        ],
+        "precision": null,
+        "misses": []
+      },
+      "safety_lexicon_only": {
+        "positives": 0,
+        "tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "recall": null,
+        "recall_ci95": [
+          0.0,
+          1.0
+        ],
+        "precision": null,
+        "misses": []
+      },
+      "safety_llm_only": {
+        "positives": 0,
+        "tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "recall": null,
+        "recall_ci95": [
+          0.0,
+          1.0
+        ],
+        "precision": null,
+        "misses": []
+      },
+      "valid_first_pass": 1.0,
+      "valid_after_retry": 1.0,
+      "latency_ms_p50": 5353,
+      "latency_ms_p95": 6294
+    },
+    "hinglish": {
+      "n": 21,
+      "issue_macro_f1": 1.0,
+      "issue_accuracy": 1.0,
+      "issue_accuracy_ci95": [
+        0.8453561767357979,
+        0.9999999999999998
+      ],
+      "baseline_majority_macro_f1": 0.042735042735042736,
+      "aspect_sentiment": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "safety_combined": {
+        "positives": 3,
+        "tp": 3,
+        "fn": 0,
+        "fp": 0,
+        "recall": 1.0,
+        "recall_ci95": [
+          0.4384939195509822,
+          1.0
+        ],
+        "precision": 1.0,
+        "misses": []
+      },
+      "safety_lexicon_only": {
+        "positives": 3,
+        "tp": 3,
+        "fn": 0,
+        "fp": 0,
+        "recall": 1.0,
+        "recall_ci95": [
+          0.4384939195509822,
+          1.0
+        ],
+        "precision": 1.0,
+        "misses": []
+      },
+      "safety_llm_only": {
+        "positives": 3,
+        "tp": 3,
+        "fn": 0,
+        "fp": 0,
+        "recall": 1.0,
+        "recall_ci95": [
+          0.4384939195509822,
+          1.0
+        ],
+        "precision": 1.0,
+        "misses": []
+      },
+      "valid_first_pass": 1.0,
+      "valid_after_retry": 1.0,
+      "latency_ms_p50": 5431,
+      "latency_ms_p95": 6627
+    }
+  }
+}

@@ -1,0 +1,733 @@
+{
+  "meta": {
+    "split": "dev",
+    "model": "qwen3:8b",
+    "prompt_version": "1f2b9966",
+    "ran_at": "2026-12-13T19:06:33",
+    "n": 30
+  },
+  "overall": {
+    "n": 30,
+    "issue_macro_f1": 1.0,
+    "issue_accuracy": 1.0,
+    "issue_accuracy_ci95": [
+      0.886482908609522,
+      1.0
+    ],
+    "baseline_majority_macro_f1": 0.05128205128205129,
+    "aspect_sentiment": {
+      "precision": 0.8787878787878788,
+      "recall": 0.8055555555555556,
+      "f1": 0.8405797101449276,
+      "rows_with_gold": 30
+    },
+    "safety_combined": {
+      "positives": 3,
+      "tp": 3,
+      "fn": 0,
+      "fp": 0,
+      "recall": 1.0,
+      "recall_ci95": [
+        0.4384939195509822,
+        1.0
+      ],
+      "precision": 1.0,
+      "misses": []
+    },
+    "safety_lexicon_only": {
+      "positives": 3,
+      "tp": 3,
+      "fn": 0,
+      "fp": 0,
+      "recall": 1.0,
+      "recall_ci95": [
+        0.4384939195509822,
+        1.0
+      ],
+      "precision": 1.0,
+      "misses": []
+    },
+    "safety_llm_only": {
+      "positives": 3,
+      "tp": 3,
+      "fn": 0,
+      "fp": 0,
+      "recall": 1.0,
+      "recall_ci95": [
+        0.4384939195509822,
+        1.0
+      ],
+      "precision": 1.0,
+      "misses": []
+    },
+    "valid_first_pass": 1.0,
+    "valid_after_retry": 1.0,
+    "latency_ms_p50": 5916.5,
+    "latency_ms_p95": 9058
+  },
+  "by_language": {
+    "en": {
+      "n": 9,
+      "issue_macro_f1": 1.0,
+      "issue_accuracy": 1.0,
+      "issue_accuracy_ci95": [
+        0.7008472464490406,
+        1.0
+      ],
+      "baseline_majority_macro_f1": 0.10256410256410257,
+      "aspect_sentiment": {
+        "precision": 0.6363636363636364,
+        "recall": 0.6363636363636364,
+        "f1": 0.6363636363636364,
+        "rows_with_gold": 9
+      },
+      "safety_combined": {
+        "positives": 0,
+        "tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "recall": null,
+        "recall_ci95": [
+          0.0,
+          1.0
+        ],
+        "precision": null,
+        "misses": []
+      },
+      "safety_lexicon_only": {
+        "positives": 0,
+        "tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "recall": null,
+        "recall_ci95": [
+          0.0,
+          1.0
+        ],
+        "precision": null,
+        "misses": []
+      },
+      "safety_llm_only": {
+        "positives": 0,
+        "tp": 0,
+        "fn": 0,
+        "fp": 0,
+        "recall": null,
+        "recall_ci95": [
+          0.0,
+          1.0
+        ],
+        "precision": null,
+        "misses": []
+      },
+      "valid_first_pass": 1.0,
+      "valid_after_retry": 1.0,
+      "latency_ms_p50": 5446,
+      "latency_ms_p95": 9058
+    },
+    "hinglish": {
+      "n": 21,
+      "issue_macro_f1": 1.0,
+      "issue_accuracy": 1.0,
+      "issue_accuracy_ci95": [
+        0.8453561767357979,
+        0.9999999999999998
+      ],
+      "baseline_majority_macro_f1": 0.042735042735042736,
+      "aspect_sentiment": {
+        "precision": 1.0,
+        "recall": 0.88,
+        "f1": 0.9361702127659575,
+        "rows_with_gold": 21
+      },
+      "safety_combined": {
+        "positives": 3,
+        "tp": 3,
+        "fn": 0,
+        "fp": 0,
+        "recall": 1.0,
+        "recall_ci95": [
+          0.4384939195509822,
+          1.0
+        ],
+        "precision": 1.0,
+        "misses": []
+      },
+      "safety_lexicon_only": {
+        "positives": 3,
+        "tp": 3,
+        "fn": 0,
+        "fp": 0,
+        "recall": 1.0,
+        "recall_ci95": [
+          0.4384939195509822,
+          1.0
+        ],
+        "precision": 1.0,
+        "misses": []
+      },
+      "safety_llm_only": {
+        "positives": 3,
+        "tp": 3,
+        "fn": 0,
+        "fp": 0,
+        "recall": 1.0,
+        "recall_ci95": [
+          0.4384939195509822,
+          1.0
+        ],
+        "precision": 1.0,
+        "misses": []
+      },
+      "valid_first_pass": 1.0,
+      "valid_after_retry": 1.0,
+      "latency_ms_p50": 6016,
+      "latency_ms_p95": 8853
+    }
+  },
+  "rows": [
+    {
+      "id": "SYN-001",
+      "issue_expected": "none",
+      "issue_pred": "none",
+      "aspects_expected": [
+        [
+          "efficacy",
+          "positive"
+        ],
+        [
+          "price_value",
+          "positive"
+        ],
+        [
+          "texture",
+          "positive"
+        ]
+      ],
+      "aspects_pred": [
+        [
+          "efficacy",
+          "positive"
+        ],
+        [
+          "price_value",
+          "positive"
+        ],
+        [
+          "texture",
+          "positive"
+        ]
+      ]
+    },
+    {
+      "id": "SYN-002",
+      "issue_expected": "none",
+      "issue_pred": "none",
+      "aspects_expected": [
+        [
+          "texture",
+          "positive"
+        ]
+      ],
+      "aspects_pred": [
+        [
+          "texture",
+          "positive"
+        ]
+      ]
+    },
+    {
+      "id": "SYN-003",
+      "issue_expected": "fragrance",
+      "issue_pred": "fragrance",
+      "aspects_expected": [
+        [
+          "efficacy",
+          "positive"
+        ],
+        [
+          "fragrance",
+          "negative"
+        ]
+      ],
+      "aspects_pred": [
+        [
+          "fragrance",
+          "negative"
+        ]
+      ]
+    },
+    {
+      "id": "SYN-004",
+      "issue_expected": "ineffective",
+      "issue_pred": "ineffective",
+      "aspects_expected": [
+        [
+          "efficacy",
+          "negative"
+        ]
+      ],
+      "aspects_pred": [
+        [
+          "efficacy",
+          "negative"
+        ]
+      ]
+    },
+    {
+      "id": "SYN-005",
+      "issue_expected": "shade_mismatch",
+      "issue_pred": "shade_mismatch",
+      "aspects_expected": [
+        [
+          "shade_match",
+          "negative"
+        ]
+      ],
+      "aspects_pred": [
+        [
+          "shade_match",
+          "negative"
+        ]
+      ]
+    },
+    {
+      "id": "SYN-006",
+      "issue_expected": "texture_feel",
+      "issue_pred": "texture_feel",
+      "aspects_expected": [
+        [
+          "texture",
+          "negative"
+        ]
+      ],
+      "aspects_pred": [
+        [
+          "texture",
+          "negative"
+        ]
+      ]
+    },
+    {
+      "id": "SYN-007",
+      "issue_expected": "delivery_service",
+      "issue_pred": "delivery_service",
+      "aspects_expected": [
+        [
+          "delivery_service",
+          "negative"
+        ]
+      ],
+      "aspects_pred": []
+    },
+    {
+      "id": "SYN-008",
+      "issue_expected": "price_value",
+      "issue_pred": "price_value",
+      "aspects_expected": [
+        [
+          "efficacy",
+          "positive"
+        ]
+      ],
+      "aspects_pred": [
+        [
+          "efficacy",
+          "positive"
+        ]
+      ]
+    },
+    {
+      "id": "SYN-009",
+      "issue_expected": "ineffective",
+      "issue_pred": "ineffective",
+      "aspects_expected": [
+        [
+          "efficacy",
+          "negative"
+        ]
+      ],
+      "aspects_pred": [
+        [
+          "efficacy",
+          "negative"
+        ]
+      ]
+    },
+    {
+      "id": "SYN-010",
+      "issue_expected": "none",
+      "issue_pred": "none",
+      "aspects_expected": [
+        [
+          "packaging",
+          "positive"
+        ]
+      ],
+      "aspects_pred": [
+        [
+          "packaging",
+          "positive"
+        ]
+      ]
+    },
+    {
+      "id": "SYN-011",
+      "issue_expected": "fragrance",
+      "issue_pred": "fragrance",
+      "aspects_expected": [
+        [
+          "fragrance",
+          "mixed"
+        ]
+      ],
+      "aspects_pred": [
+        [
+          "fragrance",
+          "negative"
+        ],
+        [
+          "fragrance",
+          "positive"
+        ]
+      ]
+    },
+    {
+      "id": "SYN-012",
+      "issue_expected": "none",
+      "issue_pred": "none",
+      "aspects_expected": [
+        [
+          "efficacy",
+          "positive"
+        ],
+        [
+          "texture",
+          "positive"
+        ]
+      ],
+      "aspects_pred": [
+        [
+          "efficacy",
+          "positive"
+        ],
+        [
+          "texture",
+          "positive"
+        ]
+      ]
+    },
+    {
+      "id": "SYN-013",
+      "issue_expected": "skin_reaction",
+      "issue_pred": "skin_reaction",
+      "aspects_expected": [
+        [
+          "skin_reaction",
+          "negative"
+        ]
+      ],
+      "aspects_pred": [
+        [
+          "skin_reaction",
+          "negative"
+        ]
+      ]
+    },
+    {
+      "id": "SYN-014",
+      "issue_expected": "none",
+      "issue_pred": "none",
+      "aspects_expected": [
+        [
+          "efficacy",
+          "positive"
+        ],
+        [
+          "fragrance",
+          "positive"
+        ]
+      ],
+      "aspects_pred": [
+        [
+          "efficacy",
+          "positive"
+        ],
+        [
+          "fragrance",
+          "positive"
+        ]
+      ]
+    },
+    {
+      "id": "SYN-015",
+      "issue_expected": "texture_feel",
+      "issue_pred": "texture_feel",
+      "aspects_expected": [
+        [
+          "texture",
+          "negative"
+        ]
+      ],
+      "aspects_pred": [
+        [
+          "texture",
+          "negative"
+        ]
+      ]
+    },
+    {
+      "id": "SYN-016",
+      "issue_expected": "ineffective",
+      "issue_pred": "ineffective",
+      "aspects_expected": [
+        [
+          "efficacy",
+          "negative"
+        ]
+      ],
+      "aspects_pred": [
+        [
+          "efficacy",
+          "negative"
+        ]
+      ]
+    },
+    {
+      "id": "SYN-017",
+      "issue_expected": "packaging_damage",
+      "issue_pred": "packaging_damage",
+      "aspects_expected": [
+        [
+          "packaging",
+          "negative"
+        ]
+      ],
+      "aspects_pred": []
+    },
+    {
+      "id": "SYN-018",
+      "issue_expected": "none",
+      "issue_pred": "none",
+      "aspects_expected": [
+        [
+          "shade_match",
+          "positive"
+        ]
+      ],
+      "aspects_pred": [
+        [
+          "shade_match",
+          "positive"
+        ]
+      ]
+    },
+    {
+      "id": "SYN-019",
+      "issue_expected": "ineffective",
+      "issue_pred": "ineffective",
+      "aspects_expected": [
+        [
+          "efficacy",
+          "negative"
+        ]
+      ],
+      "aspects_pred": [
+        [
+          "efficacy",
+          "negative"
+        ]
+      ]
+    },
+    {
+      "id": "SYN-020",
+      "issue_expected": "none",
+      "issue_pred": "none",
+      "aspects_expected": [
+        [
+          "texture",
+          "mixed"
+        ]
+      ],
+      "aspects_pred": [
+        [
+          "efficacy",
+          "positive"
+        ],
+        [
+          "texture",
+          "positive"
+        ]
+      ]
+    },
+    {
+      "id": "SYN-021",
+      "issue_expected": "price_value",
+      "issue_pred": "price_value",
+      "aspects_expected": [
+        [
+          "price_value",
+          "negative"
+        ]
+      ],
+      "aspects_pred": [
+        [
+          "price_value",
+          "negative"
+        ]
+      ]
+    },
+    {
+      "id": "SYN-022",
+      "issue_expected": "fragrance",
+      "issue_pred": "fragrance",
+      "aspects_expected": [
+        [
+          "fragrance",
+          "negative"
+        ]
+      ],
+      "aspects_pred": [
+        [
+          "fragrance",
+          "negative"
+        ]
+      ]
+    },
+    {
+      "id": "SYN-023",
+      "issue_expected": "none",
+      "issue_pred": "none",
+      "aspects_expected": [
+        [
+          "delivery_service",
+          "positive"
+        ],
+        [
+          "packaging",
+          "positive"
+        ]
+      ],
+      "aspects_pred": []
+    },
+    {
+      "id": "SYN-024",
+      "issue_expected": "skin_reaction",
+      "issue_pred": "skin_reaction",
+      "aspects_expected": [
+        [
+          "skin_reaction",
+          "negative"
+        ]
+      ],
+      "aspects_pred": [
+        [
+          "skin_reaction",
+          "negative"
+        ]
+      ]
+    },
+    {
+      "id": "SYN-025",
+      "issue_expected": "packaging_damage",
+      "issue_pred": "packaging_damage",
+      "aspects_expected": [
+        [
+          "packaging",
+          "negative"
+        ]
+      ],
+      "aspects_pred": [
+        [
+          "packaging",
+          "negative"
+        ]
+      ]
+    },
+    {
+      "id": "SYN-026",
+      "issue_expected": "packaging_damage",
+      "issue_pred": "packaging_damage",
+      "aspects_expected": [
+        [
+          "packaging",
+          "negative"
+        ]
+      ],
+      "aspects_pred": [
+        [
+          "packaging",
+          "negative"
+        ]
+      ]
+    },
+    {
+      "id": "SYN-027",
+      "issue_expected": "packaging_damage",
+      "issue_pred": "packaging_damage",
+      "aspects_expected": [
+        [
+          "packaging",
+          "negative"
+        ]
+      ],
+      "aspects_pred": [
+        [
+          "packaging",
+          "negative"
+        ]
+      ]
+    },
+    {
+      "id": "SYN-028",
+      "issue_expected": "none",
+      "issue_pred": "none",
+      "aspects_expected": [
+        [
+          "efficacy",
+          "positive"
+        ]
+      ],
+      "aspects_pred": [
+        [
+          "efficacy",
+          "positive"
+        ]
+      ]
+    },
+    {
+      "id": "SYN-029",
+      "issue_expected": "skin_reaction",
+      "issue_pred": "skin_reaction",
+      "aspects_expected": [
+        [
+          "skin_reaction",
+          "negative"
+        ]
+      ],
+      "aspects_pred": [
+        [
+          "skin_reaction",
+          "negative"
+        ]
+      ]
+    },
+    {
+      "id": "SYN-030",
+      "issue_expected": "ineffective",
+      "issue_pred": "ineffective",
+      "aspects_expected": [
+        [
+          "efficacy",
+          "negative"
+        ]
+      ],
+      "aspects_pred": [
+        [
+          "efficacy",
+          "negative"
+        ]
+      ]
+    }
+  ]
+}

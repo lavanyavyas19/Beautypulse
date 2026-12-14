@@ -1,0 +1,5 @@
+review_id,review_text,rating,review_date,product_code,category
+N8N-O01,Cream lagate hi khujli shuru ho gayi aur skin pe rashes aa gaye.,1,2026-12-12,DEMO-MOIST-B,skincare
+N8N-O02,"Shampoo ka foam accha hai aur smell bhi halki si hai, buy again.",5,2026-12-12,DEMO-SHAMP-C,haircare
+N8N-O03,"Delivery two days early, box was intact and sealed properly.",5,2026-12-12,DEMO-SERUM-A,skincare
+N8N-O04,"Sunscreen thoda mehenga hai par texture light hai, daily use ke liye theek.",4,2026-12-12,DEMO-SUN-E,skincare

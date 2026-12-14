@@ -1,0 +1,5 @@
+review_id,review_text,rating,review_date,product_code,category
+N8N-R01,"Dar tha ki reaction hoga par bilkul jalan nahi hui, skin ekdum calm rahi.",5,2026-12-12,DEMO-SERUM-A,skincare
+N8N-R02,"Sensitive skin pe bhi no irritation at all, very gentle formula.",5,2026-12-12,DEMO-MOIST-B,skincare
+N8N-R03,Skin pe halki redness dikhi par thodi der mein chali gayi.,3,2026-12-12,DEMO-SUN-E,skincare
+N8N-R04,"Lagane ke baad chhote daane aaye, pata nahi isse hue ya mausam se.",2,2026-12-12,DEMO-SHAMP-C,haircare
